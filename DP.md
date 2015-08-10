@@ -13,6 +13,14 @@
 
 http://stackoverflow.com/questions/6184869/what-is-difference-between-memoization-and-dynamic-programming
 
+> Fibonacci sequence.
+
+    def fibo(n):
+        if n == 1 or n == 2:
+            return n
+
+        return fibo(n - 1) + fibo(n - 2)
+
 > My use-case of memoization without DP.
 
     class_store = {}
