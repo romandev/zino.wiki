@@ -75,6 +75,6 @@ http://terms.naver.com/entry.nhn?docId=759993&cid=50324&categoryId=50324
 > DP를 적용하기 위해서는?
 
 * Overlapping subproblems
-** http://www.geeksforgeeks.org/dynamic-programming-set-1/
+  http://www.geeksforgeeks.org/dynamic-programming-set-1/
 * Optimal substructure.
 ** http://www.geeksforgeeks.org/dynamic-programming-set-2-optimal-substructure-property/
