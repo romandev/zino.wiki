@@ -1,10 +1,13 @@
+## Dynamic Programming 용어
+에서 Programming이란 의미는 "테이블을 채우다"라는 의미라고 함.
+
 ## Dynamic Programming VS Memoization
 
 > What's difference between them?
 
 http://stackoverflow.com/questions/6184869/what-is-difference-between-memoization-and-dynamic-programming
 
-> **Memoization (my example)**
+> Memoization example without recursion.
 
     class_store = {}
     def get_or_create(cl_number):
