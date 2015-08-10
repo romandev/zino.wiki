@@ -1,6 +1,7 @@
 ## Dynamic Programming 용어
 에서 Programming이란 의미는 "테이블을 채우다"라는 의미라고 함.
 
+
 ## Dynamic Programming VS Memoization
 
 > DP와 Memoization의 관계 설명 예시
