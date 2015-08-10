@@ -68,7 +68,7 @@ http://stackoverflow.com/questions/6184869/what-is-difference-between-memoizatio
 
 ## 최적성의 원리(Principle of optimality)
 
-> What's that?
+> 님.. 이게 멍게소리인지..?
 
 http://terms.naver.com/entry.nhn?docId=759993&cid=50324&categoryId=50324
 
@@ -80,3 +80,7 @@ http://terms.naver.com/entry.nhn?docId=759993&cid=50324&categoryId=50324
     - http://www.geeksforgeeks.org/dynamic-programming-set-2-optimal-substructure-property/
 * More..
     - http://20bits.com/article/introduction-to-dynamic-programming#subproblems
+
+> 그렇다면 이러한 것들을 실제로 '잘'하려면? DP문제를 잘하려면?
+* 주구장창 문제를 풀어보는 수 밖에 없다.
+* 직관적 사고 능력을 요함. (+ 수학적 베이스가 튼튼하면 좋음)
