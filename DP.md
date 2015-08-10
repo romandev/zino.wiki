@@ -77,4 +77,4 @@ http://terms.naver.com/entry.nhn?docId=759993&cid=50324&categoryId=50324
 * Overlapping subproblems
     - http://www.geeksforgeeks.org/dynamic-programming-set-1/
 * Optimal substructure.
-** http://www.geeksforgeeks.org/dynamic-programming-set-2-optimal-substructure-property/
+    - http://www.geeksforgeeks.org/dynamic-programming-set-2-optimal-substructure-property/
