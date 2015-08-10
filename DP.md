@@ -72,7 +72,9 @@ http://stackoverflow.com/questions/6184869/what-is-difference-between-memoizatio
 
 http://terms.naver.com/entry.nhn?docId=759993&cid=50324&categoryId=50324
 
-> Overlapping subproblems and Optimal substructure.
+> DP를 적용하기 위해서는?
 
-http://www.geeksforgeeks.org/dynamic-programming-set-1/
-http://www.geeksforgeeks.org/dynamic-programming-set-2-optimal-substructure-property/
+* Overlapping subproblems
+** http://www.geeksforgeeks.org/dynamic-programming-set-1/
+* Optimal substructure.
+** http://www.geeksforgeeks.org/dynamic-programming-set-2-optimal-substructure-property/
