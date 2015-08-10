@@ -65,3 +65,8 @@ http://stackoverflow.com/questions/6184869/what-is-difference-between-memoizatio
 
         class_store[class_name] = defined_class
         return class_store[class_name]
+
+## 최적성의 원리(Principle of optimality)
+
+> What's that?
+http://terms.naver.com/entry.nhn?docId=759993&cid=50324&categoryId=50324
