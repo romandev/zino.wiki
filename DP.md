@@ -13,7 +13,7 @@
 
 http://stackoverflow.com/questions/6184869/what-is-difference-between-memoization-and-dynamic-programming
 
-> Memoization example without recursion.
+> My use-case of memoization without DP.
 
     class_store = {}
     def get_or_create(cl_number):
