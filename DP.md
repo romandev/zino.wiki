@@ -73,5 +73,6 @@ http://stackoverflow.com/questions/6184869/what-is-difference-between-memoizatio
 http://terms.naver.com/entry.nhn?docId=759993&cid=50324&categoryId=50324
 
 > Overlapping subproblems and Optimal substructure.
+
 http://www.geeksforgeeks.org/dynamic-programming-set-1/
 http://www.geeksforgeeks.org/dynamic-programming-set-2-optimal-substructure-property/
