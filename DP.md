@@ -21,6 +21,32 @@ http://stackoverflow.com/questions/6184869/what-is-difference-between-memoizatio
 
         return fibo(n - 1) + fibo(n - 2)
 
+> Fibonacci with memoization
+
+    memo = [0] * 1001
+    def fibo_with_memo(n):
+        if n == 1 or n == 2:
+            return 1
+
+        if memo[n] != 0:
+            return memo[n]
+
+        memo[n] = fibo_with_memo(n - 1) + fibo_with_memo(n - 2)
+        return memo[n]
+
+> Fibonacci with DP
+
+    table = [0] * 1001
+    table[0] = 0
+    table[1] = 1
+    def fibo_with_dp(n):
+        if n == 1:
+            return table[n]
+
+        for i in range(2, n + 1):
+            table[i] = table[i - 1] + table[i - 2]
+        return table[n]
+
 > My use-case of memoization without DP.
 
     class_store = {}
