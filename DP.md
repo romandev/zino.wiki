@@ -2,6 +2,7 @@
 
 http://stackoverflow.com/questions/6184869/what-is-difference-between-memoization-and-dynamic-programming
 
+
 > **Memoization (my example)**
 
     class_store = {}
