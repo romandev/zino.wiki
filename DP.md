@@ -1,7 +1,8 @@
+## Dynamic Programming VS Memoization
+
 > **Dynamic Programming VS Memoization**
 
 http://stackoverflow.com/questions/6184869/what-is-difference-between-memoization-and-dynamic-programming
-
 
 > **Memoization (my example)**
 
