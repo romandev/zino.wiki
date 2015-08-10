@@ -81,6 +81,10 @@ http://terms.naver.com/entry.nhn?docId=759993&cid=50324&categoryId=50324
 * More..
     - http://20bits.com/article/introduction-to-dynamic-programming#subproblems
 
+> Greedy VS DP
+
+http://cky5122.blog.me/80195173113
+
 > 그렇다면 이러한 것들을 실제로 '잘'하려면? DP문제를 잘하려면?
 
 * 주구장창 문제를 풀어보는 수 밖에 없다. (퍼즐 문제 풀기 느낌?)
