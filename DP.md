@@ -3,7 +3,13 @@
 
 ## Dynamic Programming VS Memoization
 
-> What's difference between them?
+> DP와 Memoization의 관계 설명 예시
+
+* DP = Memoization
+* Memoization is subset of DP or DP is subset of Memoization.
+* DP = Bottom-up, Memoization = Top-down
+
+> What's difference between them? (from stackoverflow)
 
 http://stackoverflow.com/questions/6184869/what-is-difference-between-memoization-and-dynamic-programming
 
